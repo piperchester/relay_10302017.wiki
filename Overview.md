@@ -6,3 +6,4 @@
   - One to go to the rest service to request data
 
 - GraphQL: An API wrapper for your data
+  - A query language to access fragments of the data graph
