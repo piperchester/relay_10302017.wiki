@@ -8,6 +8,7 @@
 - GraphQL: An API wrapper for your data
   - A query language to access fragments of the data graph
   - Over/underfetching problem.
+  - If your database is the public library, *then GraphQL would be the librarian*.
 
 - Relay
   -  Figures out which components are going to render and will get the query fragments for them. It will compile these into a single query — a consolidated list of properties that it needs from the server
