@@ -7,6 +7,10 @@
 
 - GraphQL: An API wrapper for your data
   - A query language to access fragments of the data graph
+  - Over/underfetching problem.
 
 - Relay
   -  Figures out which components are going to render and will get the query fragments for them. It will compile these into a single query — a consolidated list of properties that it needs from the server
+
+- Problems w/ React components
+  - What data do we need?
