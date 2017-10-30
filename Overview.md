@@ -4,3 +4,5 @@
 - User clicks, dispatches two actions
   - One to display a spinner
   - One to go to the rest service to request data
+
+- GraphQL: An API wrapper for your data
