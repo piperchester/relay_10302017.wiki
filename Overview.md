@@ -11,6 +11,7 @@
 
 - Relay
   -  Figures out which components are going to render and will get the query fragments for them. It will compile these into a single query — a consolidated list of properties that it needs from the server
+  - Manages store, make AJAX calls to the GraphQL server to get the data, colocates queries, has a validation system against the GraphQL schema
 
 - Problems w/ React components
   - What data do we need?
